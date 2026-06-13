@@ -1,6 +1,6 @@
 # Privacy Policy — NaturalizeNow
 
-**Last updated: June 11, 2026**
+**Last updated: June 13, 2026**
 
 NaturalizeNow ("the App") is operated by Definitely Not A LLC ("we," "us," or "our"). This Privacy Policy explains what information we collect, how we use it, and your rights regarding that information.
 
@@ -77,7 +77,7 @@ We do not sell, rent, or share your personal information with third parties, exc
 
 All profile data lives on your device. To delete it:
 
-1. Open the App → Profile tab → scroll to bottom → **Delete Profile Data**
+1. Open the App → Profile tab → scroll to bottom → **Reset All Profile Data**
 2. Or delete the App from your device entirely
 
 We do not retain copies of your data on any server.

@@ -1,6 +1,6 @@
 # Terms of Use — NaturalizeNow
 
-**Last updated: June 11, 2026**
+**Last updated: June 13, 2026**
 
 Please read these Terms of Use ("Terms") carefully before using NaturalizeNow ("the App"), operated by Definitely Not A LLC ("we," "us," or "our"). By downloading or using the App, you agree to be bound by these Terms.
 
