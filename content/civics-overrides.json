@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-07-02",
+  "overrides": [
+    {
+      "test": "2008",
+      "id": 28,
+      "primaryAnswer": "Donald J. Trump",
+      "acceptedAnswers": ["Donald J. Trump", "Donald Trump", "Trump"],
+      "spanishPrimaryAnswer": "Donald J. Trump"
+    },
+    {
+      "test": "2008",
+      "id": 29,
+      "primaryAnswer": "JD Vance",
+      "acceptedAnswers": ["JD Vance", "James David Vance", "Vance"],
+      "spanishPrimaryAnswer": "JD Vance"
+    },
+    {
+      "test": "2008",
+      "id": 40,
+      "primaryAnswer": "John Roberts",
+      "acceptedAnswers": ["John Roberts", "John G. Roberts, Jr.", "Roberts"],
+      "spanishPrimaryAnswer": "John Roberts"
+    },
+    {
+      "test": "2008",
+      "id": 47,
+      "primaryAnswer": "Mike Johnson",
+      "acceptedAnswers": ["Mike Johnson", "Johnson"],
+      "spanishPrimaryAnswer": "Mike Johnson"
+    },
+    {
+      "test": "2025",
+      "id": 30,
+      "primaryAnswer": "Mike Johnson",
+      "acceptedAnswers": ["Mike Johnson", "Johnson"],
+      "spanishPrimaryAnswer": "Mike Johnson"
+    },
+    {
+      "test": "2025",
+      "id": 38,
+      "primaryAnswer": "Donald J. Trump",
+      "acceptedAnswers": ["Donald J. Trump", "Donald Trump", "Trump"],
+      "spanishPrimaryAnswer": "Donald J. Trump"
+    },
+    {
+      "test": "2025",
+      "id": 39,
+      "primaryAnswer": "JD Vance",
+      "acceptedAnswers": ["JD Vance", "James David Vance", "Vance"],
+      "spanishPrimaryAnswer": "JD Vance"
+    },
+    {
+      "test": "2025",
+      "id": 57,
+      "primaryAnswer": "John Roberts",
+      "acceptedAnswers": ["John Roberts", "John G. Roberts, Jr.", "Roberts"],
+      "spanishPrimaryAnswer": "John Roberts"
+    }
+  ]
+}
