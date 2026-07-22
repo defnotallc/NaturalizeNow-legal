@@ -1,107 +1,106 @@
 {
-  "schemaVersion": 2,
-  "updated": "2026-07-02",
+  "schemaVersion": 3,
+  "updated": "2026-07-22",
+  "fees": {
+    "onlineFee": "$760",
+    "mailFee": "$810",
+    "effectiveLabel": "April 2024"
+  },
   "overrides": [
     {
       "test": "2008",
       "id": 28,
       "primaryAnswer": "Donald J. Trump",
-      "acceptedAnswers": [
-        "Donald J. Trump",
-        "Donald Trump",
-        "Trump"
-      ],
+      "acceptedAnswers": ["Donald J. Trump", "Donald Trump", "Trump"],
       "translations": {
-        "es": "Donald J. Trump"
+        "es": "Donald J. Trump",
+        "vi": "Donald J. Trump",
+        "zh-Hans": "唐纳德·J·特朗普",
+        "tl": "Donald J. Trump"
       }
     },
     {
       "test": "2008",
       "id": 29,
       "primaryAnswer": "JD Vance",
-      "acceptedAnswers": [
-        "JD Vance",
-        "James David Vance",
-        "Vance"
-      ],
+      "acceptedAnswers": ["JD Vance", "James David Vance", "Vance"],
       "translations": {
-        "es": "JD Vance"
+        "es": "JD Vance",
+        "vi": "JD Vance",
+        "zh-Hans": "JD·万斯",
+        "tl": "JD Vance"
       }
     },
     {
       "test": "2008",
       "id": 40,
       "primaryAnswer": "John Roberts",
-      "acceptedAnswers": [
-        "John Roberts",
-        "John G. Roberts, Jr.",
-        "Roberts"
-      ],
+      "acceptedAnswers": ["John Roberts", "John G. Roberts, Jr.", "Roberts"],
       "translations": {
-        "es": "John Roberts"
+        "es": "John Roberts",
+        "vi": "John Roberts",
+        "zh-Hans": "约翰·罗伯茨",
+        "tl": "John Roberts"
       }
     },
     {
       "test": "2008",
       "id": 47,
       "primaryAnswer": "Mike Johnson",
-      "acceptedAnswers": [
-        "Mike Johnson",
-        "Johnson"
-      ],
+      "acceptedAnswers": ["Mike Johnson", "Johnson"],
       "translations": {
-        "es": "Mike Johnson"
+        "es": "Mike Johnson",
+        "vi": "Mike Johnson",
+        "zh-Hans": "迈克·约翰逊",
+        "tl": "Mike Johnson"
       }
     },
     {
       "test": "2025",
       "id": 30,
       "primaryAnswer": "Mike Johnson",
-      "acceptedAnswers": [
-        "Mike Johnson",
-        "Johnson"
-      ],
+      "acceptedAnswers": ["Mike Johnson", "Johnson"],
       "translations": {
-        "es": "Mike Johnson"
+        "es": "Mike Johnson",
+        "vi": "Mike Johnson",
+        "zh-Hans": "迈克·约翰逊",
+        "tl": "Mike Johnson"
       }
     },
     {
       "test": "2025",
       "id": 38,
       "primaryAnswer": "Donald J. Trump",
-      "acceptedAnswers": [
-        "Donald J. Trump",
-        "Donald Trump",
-        "Trump"
-      ],
+      "acceptedAnswers": ["Donald J. Trump", "Donald Trump", "Trump"],
       "translations": {
-        "es": "Donald J. Trump"
+        "es": "Donald J. Trump",
+        "vi": "Donald J. Trump",
+        "zh-Hans": "唐纳德·J·特朗普",
+        "tl": "Donald J. Trump"
       }
     },
     {
       "test": "2025",
       "id": 39,
       "primaryAnswer": "JD Vance",
-      "acceptedAnswers": [
-        "JD Vance",
-        "James David Vance",
-        "Vance"
-      ],
+      "acceptedAnswers": ["JD Vance", "James David Vance", "Vance"],
       "translations": {
-        "es": "JD Vance"
+        "es": "JD Vance",
+        "vi": "JD Vance",
+        "zh-Hans": "JD·万斯",
+        "tl": "JD Vance"
       }
     },
     {
       "test": "2025",
       "id": 57,
       "primaryAnswer": "John Roberts",
-      "acceptedAnswers": [
-        "John Roberts",
-        "John G. Roberts, Jr.",
-        "Roberts"
-      ],
+      "acceptedAnswers": ["John Roberts", "John G. Roberts, Jr.", "Roberts"],
       "translations": {
-        "es": "John Roberts"
+        "es": "John Roberts",
+        "vi": "John Roberts",
+        "zh-Hans": "约翰·罗伯茨",
+        "tl": "John Roberts"
       }
     }
   ]
