@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "updated": "2026-07-22",
+  "updated": "2026-12-13",
   "fees": {
-    "onlineFee": "$760",
-    "mailFee": "$810",
+    "onlineFee": "$710",
+    "mailFee": "$760",
     "effectiveLabel": "April 2024"
   },
   "overrides": [
