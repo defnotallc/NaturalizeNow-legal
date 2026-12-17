@@ -1,6 +1,6 @@
 # Privacy Policy — NaturalizeNow
 
-**Last updated: September 7, 2026**
+**Last updated: December 16, 2026**
 
 NaturalizeNow ("the App") is operated by Definitely Not A LLC ("we," "us," or "our"). This Privacy Policy explains what information we collect, how we use it, and your rights regarding that information.
 
@@ -47,11 +47,11 @@ You can revoke location access at any time in iOS Settings.
 
 The free version of the App displays ads served by **Google AdMob** (Google LLC). AdMob may collect:
 
-- Advertising identifiers (IDFA), subject to your ATT consent choice
+- Advertising identifiers (IDFA), only if you allow tracking in Apple's App Tracking Transparency prompt
 - General device information (device model, OS version, language)
 - Aggregated usage signals for ad targeting
 
-Premium users (monthly or lifetime purchase) see no ads and AdMob is not active for their sessions.
+Where you allow it, this advertising identifier is used for third-party advertising and is declared as tracking in the App's privacy manifest. If you decline, the App works the same and ads are not personalized. The App shows Google's consent prompt where required by region, and you can change your ad preferences from the About section. Premium users (monthly or lifetime purchase) see no ads and AdMob is not active for their sessions.
 
 For details on Google's data practices, see: [Google Privacy Policy](https://policies.google.com/privacy)
 
@@ -77,7 +77,7 @@ The App also adds your civics questions and document guides to **Spotlight**, iO
 | iCloud-synced study data | Keeps progress, bookmarks and notes consistent across your own devices |
 | Content-update request | Keeps officeholder answers and filing fees current between App Store releases |
 | Location | Finds nearby USCIS offices (on-device calculation only) |
-| IDFA / AdMob data | Serves contextually relevant ads to free users |
+| IDFA / AdMob data | Serves and measures ads for free users (personalized only if you allow tracking) |
 | Purchase receipts | Verifies premium entitlement via StoreKit |
 
 ---
